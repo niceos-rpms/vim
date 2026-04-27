@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.vim.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Vim"
+          }
+        }
+      ],
+      "name": "vim",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "vim"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "9.1.1552-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "82402fb099aef72101389ebed32c04d1c5bc396b07293442df5d61c868bb2efc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "852de20a1c2efd6820bb4543fd8707c04f82c5f824e5fb0781d6ab636fde3747"
+        }
+      ],
+      "purl": "pkg:rpm/vim@9.1.1552-1",
+      "type": "library",
+      "version": "9.1.1552-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66400ef982ba96496a4c02c5861bf5ecb317fdfccc750342111a4548f714721d"
+        }
+      ],
+      "name": "vim-9.1.1552.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "vim-9.1.1552.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eda557351146d910146e905f66cf818b4118bdbf29eb0c824cb100bbd85d8798"
+        }
+      ],
+      "name": "vimrc",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "vimrc"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "vimrc"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.vim.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Vim"
+          }
+        }
+      ],
+      "name": "vim",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "vim"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "9.1.1552-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "82402fb099aef72101389ebed32c04d1c5bc396b07293442df5d61c868bb2efc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "852de20a1c2efd6820bb4543fd8707c04f82c5f824e5fb0781d6ab636fde3747"
+        }
+      ],
+      "purl": "pkg:rpm/vim@9.1.1552-1",
+      "type": "library",
+      "version": "9.1.1552-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

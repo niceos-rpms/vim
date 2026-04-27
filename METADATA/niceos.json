@@ -1,0 +1,125 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:vim:vim:*:*:*:*:*:*:*:*",
+      "reason": "github vim/vim"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "ncurses-devel"
+    ],
+    "Conflicts": [
+      "toybox < 0.8.2-2"
+    ],
+    "Provides": [
+      "vim-X11 = 9.1.1552-1",
+      "vim-common = 9.1.1552-1",
+      "vim-enhanced = 9.1.1552-1",
+      "vim-filesystem = 9.1.1552-1",
+      "vim-minimal = 9.1.1552-1",
+      "vim-spell = 9.1.1552-1"
+    ],
+    "Requires": [
+      "python3",
+      "tcsh",
+      "vim = 9.1.1552-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/vim@9.1.1552-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "852de20a1c2efd6820bb4543fd8707c04f82c5f824e5fb0781d6ab636fde3747",
+  "metadata_format": 2,
+  "package_dir": "vim",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/vim.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "vim-9.1.1552.tar.gz",
+        "gost12": "2b2deb3a567e0f39eb105e2933e3496b5225148133f903e9d9dba3602f754822",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "vim-9.1.1552.tar.gz",
+        "remote_url": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz",
+        "sha256": "66400ef982ba96496a4c02c5861bf5ecb317fdfccc750342111a4548f714721d",
+        "size": 18679214,
+        "token": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz",
+        "wanted": "vim-9.1.1552.tar.gz"
+      },
+      {
+        "dst_name": "vimrc",
+        "gost12": "57092adea7e16314afd6c4f737e581037e14a833c45576b62982440acc879006",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "vimrc",
+        "remote_url": null,
+        "sha256": "eda557351146d910146e905f66cf818b4118bdbf29eb0c824cb100bbd85d8798",
+        "size": 2302,
+        "token": "vimrc",
+        "wanted": "vimrc"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "9.1.1552-1",
+    "gost12": "18935342be0f06384e30f426d400eb4a3aff7158ac9cf7201306052969d2304a",
+    "license": "Vim",
+    "name_tag": "vim",
+    "preprocessed_sha256": "34b2f469450866fae4cca6c26f73edcee64a3e8fd24fb90b508a99b98fae61b0",
+    "release": "1",
+    "sha256": "82402fb099aef72101389ebed32c04d1c5bc396b07293442df5d61c868bb2efc",
+    "summary": "Vim - a text editor",
+    "url": "https://www.vim.org",
+    "version": "9.1.1552"
+  },
+  "upstream_hints": {
+    "github": [
+      "vim/vim"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.vim.org"
+    ]
+  }
+}
