@@ -14,17 +14,17 @@
       "toybox < 0.8.2-2"
     ],
     "Provides": [
-      "vim-X11 = 9.1.1552-1",
-      "vim-common = 9.1.1552-1",
-      "vim-enhanced = 9.1.1552-1",
-      "vim-filesystem = 9.1.1552-1",
-      "vim-minimal = 9.1.1552-1",
-      "vim-spell = 9.1.1552-1"
+      "vim-X11 = 9.2.0407-1",
+      "vim-common = 9.2.0407-1",
+      "vim-enhanced = 9.2.0407-1",
+      "vim-filesystem = 9.2.0407-1",
+      "vim-minimal = 9.2.0407-1",
+      "vim-spell = 9.2.0407-1"
     ],
     "Requires": [
       "python3",
       "tcsh",
-      "vim = 9.1.1552-1"
+      "vim = 9.2.0407-1"
     ]
   },
   "generator": {
@@ -33,7 +33,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/vim@9.1.1552-1"
+    "purl_rpm": "pkg:rpm/vim@9.2.0407-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -43,13 +43,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "852de20a1c2efd6820bb4543fd8707c04f82c5f824e5fb0781d6ab636fde3747",
+  "lock_sha256": "564039bcfc79919edd2b1d8679223762b1d82d4b09199196374e7adc7207f34c",
   "metadata_format": 2,
   "package_dir": "vim",
   "package_dir_policy": "spec-basename",
@@ -71,16 +71,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "vim-9.1.1552.tar.gz",
-        "gost12": "2b2deb3a567e0f39eb105e2933e3496b5225148133f903e9d9dba3602f754822",
+        "dst_name": "vim-9.2.0407.tar.gz",
+        "gost12": "a40398d1d8585820c9e3f02d0d6d9d876098c624e73b1993af687213248ac7f0",
         "index": 0,
         "kind": "Source",
-        "pool_path": "vim-9.1.1552.tar.gz",
-        "remote_url": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz",
-        "sha256": "66400ef982ba96496a4c02c5861bf5ecb317fdfccc750342111a4548f714721d",
-        "size": 18679214,
-        "token": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz",
-        "wanted": "vim-9.1.1552.tar.gz"
+        "pool_path": "vim-9.2.0407.tar.gz",
+        "remote_url": "https://github.com/vim/vim/archive/v9.2.0407/vim-9.2.0407.tar.gz",
+        "sha256": "29bafee40211b942d8296a3af67d6893ed4c8c99da0c8a0e2526406eff46ce34",
+        "size": 19955138,
+        "token": "https://github.com/vim/vim/archive/v9.2.0407/vim-9.2.0407.tar.gz",
+        "wanted": "vim-9.2.0407.tar.gz"
       },
       {
         "dst_name": "vimrc",
@@ -101,16 +101,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "9.1.1552-1",
-    "gost12": "18935342be0f06384e30f426d400eb4a3aff7158ac9cf7201306052969d2304a",
+    "evr": "9.2.0407-1",
+    "gost12": "249a82d4fd1b21d75bc3440e7a204413a5b47b64aa48d7c680315cbfe293c102",
     "license": "Vim",
     "name_tag": "vim",
-    "preprocessed_sha256": "34b2f469450866fae4cca6c26f73edcee64a3e8fd24fb90b508a99b98fae61b0",
+    "preprocessed_sha256": "6a6ff7c151eb0810e55b3230bbac91094e4646968d3c3dddd9ef0d5e196f64d1",
     "release": "1",
-    "sha256": "82402fb099aef72101389ebed32c04d1c5bc396b07293442df5d61c868bb2efc",
+    "sha256": "858c28638aab751d9e8d99ea57683a9f05b981916cfd2c408b6a735b3e49afad",
     "summary": "Vim - a text editor",
     "url": "https://www.vim.org",
-    "version": "9.1.1552"
+    "version": "9.2.0407"
   },
   "upstream_hints": {
     "github": [

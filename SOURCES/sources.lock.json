@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "vim-9.1.1552.tar.gz",
-      "gost12": "2b2deb3a567e0f39eb105e2933e3496b5225148133f903e9d9dba3602f754822",
+      "dst_name": "vim-9.2.0407.tar.gz",
+      "gost12": "a40398d1d8585820c9e3f02d0d6d9d876098c624e73b1993af687213248ac7f0",
       "index": 0,
       "kind": "Source",
-      "pool_path": "vim-9.1.1552.tar.gz",
-      "remote_url": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz",
-      "sha256": "66400ef982ba96496a4c02c5861bf5ecb317fdfccc750342111a4548f714721d",
-      "size": 18679214,
-      "token": "https://github.com/vim/vim/archive/v9.1.1552/vim-9.1.1552.tar.gz",
-      "wanted": "vim-9.1.1552.tar.gz"
+      "pool_path": "vim-9.2.0407.tar.gz",
+      "remote_url": "https://github.com/vim/vim/archive/v9.2.0407/vim-9.2.0407.tar.gz",
+      "sha256": "29bafee40211b942d8296a3af67d6893ed4c8c99da0c8a0e2526406eff46ce34",
+      "size": 19955138,
+      "token": "https://github.com/vim/vim/archive/v9.2.0407/vim-9.2.0407.tar.gz",
+      "wanted": "vim-9.2.0407.tar.gz"
     },
     {
       "dst_name": "vimrc",
@@ -35,10 +35,10 @@
     "dir": "vim",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "9.1.1552-1",
+    "evr": "9.2.0407-1",
     "name": "vim",
     "release": "1",
-    "version": "9.1.1552"
+    "version": "9.2.0407"
   },
   "rpmspec_context": {
     "defines": [],
@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "vim.spec",
-    "gost12": "18935342be0f06384e30f426d400eb4a3aff7158ac9cf7201306052969d2304a",
-    "preprocessed_sha256": "34b2f469450866fae4cca6c26f73edcee64a3e8fd24fb90b508a99b98fae61b0",
-    "sha256": "82402fb099aef72101389ebed32c04d1c5bc396b07293442df5d61c868bb2efc"
+    "gost12": "249a82d4fd1b21d75bc3440e7a204413a5b47b64aa48d7c680315cbfe293c102",
+    "preprocessed_sha256": "6a6ff7c151eb0810e55b3230bbac91094e4646968d3c3dddd9ef0d5e196f64d1",
+    "sha256": "858c28638aab751d9e8d99ea57683a9f05b981916cfd2c408b6a735b3e49afad"
   }
 }
