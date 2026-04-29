@@ -5,7 +5,7 @@
 %global maj_ver vim91
 
 Name:           vim
-Version:        9.2.0407
+Version:        9.2.0413
 Release:        1%{?dist}
 Summary:        Vim - a text editor
 Summary(ru):    Текстовый редактор Vim
@@ -119,6 +119,11 @@ fi
 %{_datadir}/icons/locolor/32x32/apps/gvim.png
 
 %changelog
+* Wed Apr 29 2026 NiceOS Team <support@niceos.ru> - 9.2.0413-1
+- EN: Update vim to 9.2.0413 (upstream minor update)
+- RU: Обновление vim до версии 9.2.0413 (мелкое обновление от upstream)
+
+
 * Tue Apr 28 2026 ООО "НАЙС СОФТ ГРУПП" <niceos@ncsgp.ru> - 9.2.0407-1
 - EN: Update vim to 9.2.0407 (upstream minor update)
 - RU: Обновление vim до версии 9.2.0407 (мелкое обновление от upstream)
