@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "9.2.0413-1"
+          "value": "9.2.0420-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "ea2d159d97b5118bad49b2f70120f0ae9329f108c4fb669a8a0d7d2dffafbb22"
+          "value": "98449deb506b39f65e52a3603998f27d3e3aad6269bbe13c00def66b1f0f9c90"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "e289d1a2c0c4b448406801d4636e66c8ecc6c3fc4a34afae21601dc420727e63"
+          "value": "04a9df22b15387b49cef54417e625541659fd2658ddadf7a17db2b87444561e1"
         }
       ],
-      "purl": "pkg:rpm/vim@9.2.0413-1",
+      "purl": "pkg:rpm/vim@9.2.0420-1",
       "type": "library",
-      "version": "9.2.0413-1"
+      "version": "9.2.0420-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "baeb29566dd246e16b6a0672b3616ac533ec8f6663c8e0f3792522d245a0098f"
+          "content": "d4801c48ce9a6d92a8994667e5128a8a42005ec976ff0ff694f76e2500fc17c5"
         }
       ],
-      "name": "vim-9.2.0413.tar.gz",
+      "name": "vim-9.2.0420.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/vim/vim/archive/v9.2.0413/vim-9.2.0413.tar.gz"
+          "value": "https://github.com/vim/vim/archive/v9.2.0420/vim-9.2.0420.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "vim-9.2.0413.tar.gz"
+          "value": "vim-9.2.0420.tar.gz"
         }
       ],
       "type": "file"
@@ -118,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "9.2.0413-1"
+          "value": "9.2.0420-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "ea2d159d97b5118bad49b2f70120f0ae9329f108c4fb669a8a0d7d2dffafbb22"
+          "value": "98449deb506b39f65e52a3603998f27d3e3aad6269bbe13c00def66b1f0f9c90"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "e289d1a2c0c4b448406801d4636e66c8ecc6c3fc4a34afae21601dc420727e63"
+          "value": "04a9df22b15387b49cef54417e625541659fd2658ddadf7a17db2b87444561e1"
         }
       ],
-      "purl": "pkg:rpm/vim@9.2.0413-1",
+      "purl": "pkg:rpm/vim@9.2.0420-1",
       "type": "library",
-      "version": "9.2.0413-1"
+      "version": "9.2.0420-1"
     },
     "tools": [
       {

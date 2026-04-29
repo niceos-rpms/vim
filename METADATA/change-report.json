@@ -1,6 +1,6 @@
 {
   "actions": [
-    "source_added:vim-9.2.0413.tar.gz",
+    "source_added:vim-9.2.0420.tar.gz",
     "sources_sha256_written",
     "sources_gost_written",
     "lock_written",
@@ -16,8 +16,8 @@
       },
       "evr": {
         "changed": true,
-        "new": "9.2.0413-1",
-        "old": "9.2.0407-1"
+        "new": "9.2.0420-1",
+        "old": "9.2.0413-1"
       },
       "name": {
         "changed": false,
@@ -31,20 +31,20 @@
       },
       "version": {
         "changed": true,
-        "new": "9.2.0413",
-        "old": "9.2.0407"
+        "new": "9.2.0420",
+        "old": "9.2.0413"
       }
     },
     "sources": {
       "added": [
-        "vim-9.2.0413.tar.gz"
+        "vim-9.2.0420.tar.gz"
       ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 2,
       "old_total": 2,
       "removed": [
-        "vim-9.2.0407.tar.gz"
+        "vim-9.2.0413.tar.gz"
       ],
       "unchanged": [
         "vimrc"
@@ -53,10 +53,10 @@
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "ea2d159d97b5118bad49b2f70120f0ae9329f108c4fb669a8a0d7d2dffafbb22",
+      "dst_sha256": "98449deb506b39f65e52a3603998f27d3e3aad6269bbe13c00def66b1f0f9c90",
       "exists_in_core": true,
-      "new_sha256": "ea2d159d97b5118bad49b2f70120f0ae9329f108c4fb669a8a0d7d2dffafbb22",
-      "old_lock_sha256": "858c28638aab751d9e8d99ea57683a9f05b981916cfd2c408b6a735b3e49afad"
+      "new_sha256": "98449deb506b39f65e52a3603998f27d3e3aad6269bbe13c00def66b1f0f9c90",
+      "old_lock_sha256": "ea2d159d97b5118bad49b2f70120f0ae9329f108c4fb669a8a0d7d2dffafbb22"
     },
     "spec_file": "vim.spec",
     "status": "existing"
@@ -69,5 +69,5 @@
   },
   "mode": "update",
   "package": "vim",
-  "run_id": "20260429T202958Z"
+  "run_id": "20260429T203538Z"
 }
