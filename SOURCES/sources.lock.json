@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "vim-9.2.0420.tar.gz",
-      "gost12": "3cf51a43724c73d466c41658ea270f0fdf16371a96dcf193b9f9e2d1b11f8eee",
+      "dst_name": "vim-9.2.0526.tar.gz",
+      "gost12": "18896f4136a2658684ba516dea28934c2564c449d9e3409ab76f0bf350e76ca6",
       "index": 0,
       "kind": "Source",
-      "pool_path": "vim-9.2.0420.tar.gz",
-      "remote_url": "https://github.com/vim/vim/archive/v9.2.0420/vim-9.2.0420.tar.gz",
-      "sha256": "d4801c48ce9a6d92a8994667e5128a8a42005ec976ff0ff694f76e2500fc17c5",
-      "size": 19956259,
-      "token": "https://github.com/vim/vim/archive/v9.2.0420/vim-9.2.0420.tar.gz",
-      "wanted": "vim-9.2.0420.tar.gz"
+      "pool_path": "vim-9.2.0526.tar.gz",
+      "remote_url": "https://github.com/vim/vim/archive/v9.2.0526/vim-9.2.0526.tar.gz",
+      "sha256": "d2d5ff55627b86d4b96eaedb2f346c265ec8aae69a7f116703c4dece4ef0db49",
+      "size": 20034614,
+      "token": "https://github.com/vim/vim/archive/v9.2.0526/vim-9.2.0526.tar.gz",
+      "wanted": "vim-9.2.0526.tar.gz"
     },
     {
       "dst_name": "vimrc",
@@ -35,10 +35,10 @@
     "dir": "vim",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "9.2.0420-1",
+    "evr": "9.2.0526-1",
     "name": "vim",
     "release": "1",
-    "version": "9.2.0420"
+    "version": "9.2.0526"
   },
   "rpmspec_context": {
     "defines": [],
@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "vim.spec",
-    "gost12": "3473af609ccc9dd7d6acb38e9fe156c39f5b2b0f29322c840e618dca54a511d7",
-    "preprocessed_sha256": "d28dee6693974b7f616383ec0fc78e730877ca46afaa52cab1c9ce2af93eda00",
-    "sha256": "98449deb506b39f65e52a3603998f27d3e3aad6269bbe13c00def66b1f0f9c90"
+    "gost12": "46b44a667691651f5aeaeeb32fdb08bb96c2e2f6550860c3ddd44a0ec2c99862",
+    "preprocessed_sha256": "0b16aac52e736d1f535b276dd54bc11acae3db9853ce452b508dfad878d1990e",
+    "sha256": "1e8e25d2fe10498288d79a06a1763beb04d209054a303cb8693b011a0c2ff629"
   }
 }
